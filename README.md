@@ -41,7 +41,3 @@ The presentations are the slides submitted with the corresponding coursework ses
 ## Cleanup note
 
 This repository originally included a set of PDF handouts, classmate presentations and a Windows forensics answer key uploaded alongside the notes. I removed those third-party files and kept only guides and slides I wrote or co-authored. The unrelated vendor PDFs are no longer in the current tree.
-
-## License
-
-MIT. See `LICENSE`.
